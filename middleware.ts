@@ -16,12 +16,12 @@ export async function middleware(request: NextRequest) {
       },
 
       setAll(
-        cookiesToSet: {
-          name: string;
-          value: string;
-          options: Parameters<typeof response.cookies.set>[2];
-        }[]
-      ) {
+  cookiesToSet: {
+    name: string;
+    value: string;
+    options: Parameters<typeof response.cookies.set>[2];
+  }[]
+) {
         cookiesToSet.forEach(({ name, value }) => {
           request.cookies.set(name, value);
         });

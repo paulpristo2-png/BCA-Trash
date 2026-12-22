@@ -2,9 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, BookOpen, FileQuestion, ClipboardList, FolderOpen } from "lucide-react";
 import { Brand } from "@/components/Brand";
+import { CATEGORIES } from "@/lib/constants";
 import { ResourceList } from "@/components/ResourceList";
 import { createClient } from "@/lib/supabase/server";
-import { CATEGORIES } from "@/lib/constants";
 import type { Resource } from "@/lib/types";
 
 const icons=[BookOpen,FileQuestion,ClipboardList,FolderOpen];
